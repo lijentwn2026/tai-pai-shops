@@ -1,1 +1,1 @@
-# tai-pai-shops
+An interactive map of Taipei shops.
